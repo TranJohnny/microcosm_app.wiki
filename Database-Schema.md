@@ -2,62 +2,65 @@
 
 [[Resume_Builder.png]]
 
-## User
+## `Users`
 
-|   id    |       username       |        email         | hashedPassword |
-| :-----: | :------------------: | :------------------: | :------------: |
-| int, pk | string(30), not null | string(50), not null |     string     |
+| column name      | data type | details                   |
+| :--------------- | :-------: | :------------------------ |
+| `id`             |  integer  | not null, primary key     |
+| `username`       |  string   | not null, indexed, unique |
+| `email`          |  string   | not null, indexed, unique |
+| `hashedPassword` |  string   | not null                  |
+| `createdAt`      | datetime  | not null                  |
+| `updatedAt`      | datetime  | not null                  |
 
-## Resume
+## `Micro_Stories`
 
-|   id    |      html      |          userId           |          styleId           |
-| :-----: | :------------: | :-----------------------: | :------------------------: |
-| int, pk | text, not null | int, not null, fk=user.id | int, not null, fk=style.id |
+| column name    | data type | details               |
+| :------------- | :-------: | :-------------------- |
+| `id`           |  integer  | not null, primary key |
+| `name`         |  string   | not null              |
+| `description`  |   text    | not null              |
+| `ingredients`  |   text    | not null              |
+| `instructions` |   text    | not null              |
+| `author`       |  string   | not null              |
+| `createdAt`    | datetime  | not null              |
+| `updatedAt`    | datetime  | not null              |
 
-## Styles
 
-|   id    |         name         |
-| :-----: | :------------------: |
-| int, pk | string(50), not null |
+## `Micro_Formats`
 
-## User_Tags (BONUS)
+| column name | data type | details                        |
+| :---------- | :-------: | :----------------------------- |
+| `id`        |  integer  | not null, primary key          |
+| `userId`    |  integer  | not null, indexed, foreign key |
+| `name`      |  string   | not null, indexed, foreign key |
+| `createdAt` | datetime  | not null                       |
+| `updatedAt` | datetime  | not null                       |
 
-|   id    |         name         |          userId           |
-| :-----: | :------------------: | :-----------------------: |
-| int, pk | string(50), not null | int, not null, fk=user.id |
+- `userId` references `Users` table`
+- Sequelize `belongsToMany` `Recipes` through `CupboardRecipes` as `savedCupboards` association
 
-## Resume_User_Tags
+## `User_Subscriptions` (Join Table)
 
-|   id    |          resumeId           |           userTagId           |
-| :-----: | :-------------------------: | :---------------------------: |
-| int, pk | int, not null, fk=resume.id | int, not null, fk=user_tag.id |
+| column name  | data type | details                 |
+| :----------- | :-------: | :---------------------- |
+| `id`         |  integer  | not null, primary key   |
+| `userId` |  integer  | not null, foreign key   |
+| `followerId`   |  integer  | not null, foreign key   |
 
-## Templates
+## `Ratings`
 
-|   id    |         name         |
-| :-----: | :------------------: |
-| int, pk | string(30), not null |
+| column name  | data type | details                |
+| :----------- | :-------: | :--------------------- |
+| `id`         |  integer  | not null, primary key  |
+| `userId`     |  integer  | not null, foreign key  |
+| `content`    |   text    |                        |
+| `starRating` |  integer  | not null, min 1, max 5 |
+| `recipeId`   |  integer  | not null, foreign key |
+| `createdAt`  | datetime  | not null               |
+| `updatedAt`  | datetime  | not null               |
 
-## Fields
-
-|   id    |         name         |   resumeHtml   |    formHtml    |
-| :-----: | :------------------: | :------------: | :------------: |
-| int, pk | string(50), not null | text, not null | text, not null |
-
-## Template_Fields
-
-|   id    |          templateId           |          fieldId           |   pageOrder   |
-| :-----: | :---------------------------: | :------------------------: | :-----------: |
-| int, pk | int, not null, fk=template.id | int, not null, fk=field.id | int, not null |
-
-## Default_Tags
-
-|   id    |         name         |
-| :-----: | :------------------: |
-| int, pk | string(30), not null |
-
-## Template_Default_Tags
-
-|   id    |           defaultTagId           |          templateId           |
-| :-----: | :------------------------------: | :---------------------------: |
-| int, pk | int, not null, fk=default_tag.id | int, not null, fk=template.id |
+- `content` is allowed to be null so users can add star ratings without reviews
+- `starRating` is required for any `Rating`
+- Sequelize `belongsTo` `Recipes`
+- Sequelize `belongsTo` `Users` 
