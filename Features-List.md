@@ -1,29 +1,19 @@
 ## [Micro Stories](https://github.com/TranJohnny/microcosm_app/wiki/Micro-Stories)
 
-- **Database**
-  - Database will contain a templates table with information about how the template will style section types.
-- **Backend**
-  - Server will have a route to deliver a list of all templates to render to the template selection page.
-- **Frontend**
-  - Selecting a template will load the resume builder form with styling options for the user to work with.
+### Users can write micro stories: tiny, quick to read narratives that are provocative, funny, spooky, or even heart-wrenching.
 
 ## [Micro Formats](https://github.com/TranJohnny/microcosm_app/wiki/Use-Micro-Formats)
-- **Database**
-  - The database will contain a resumes table which will contain the generated html for the resume and a relationship to the user that created it. 
-- **Backend**
-  - 
-- **Frontend**
+
+### Micro stories support three core formats: Micro Poems, Micro Novels, and Micro Plays.
 
 ## [Timeline](https://github.com/TranJohnny/microcosm_app/wiki/Timeline)
-- **Database**
-- **Backend**
-- **Frontend**
+
+### Users have a timeline, which shows a record of the Micro Stories they have created. They can also search for other users and stories here.
 
 ## [Follow Users and Stories](https://github.com/TranJohnny/microcosm_app/wiki/Follow-Users-and-Stories)
-- **Database**
-- **Backend**
-- **Frontend**
+
+### Users can follow other users, so that the micro stories made by the users they follow show up on their timeline.
+
 ## [Bonus: Coin Economy and Levels!](https://github.com/TranJohnny/microcosm_app/wiki/Coin-Economy-and-Levels!)
-- **Database**
-- **Backend**
-- **Frontend**
+
+### Every action grants coins! Users can spend coins to subscribe to higher tiers of a creator's content; to access, for example, special Micro Stories, or the ability to message creators directly.
