@@ -13,7 +13,7 @@
 <summary> Feature Packets </summary>
 <br>
 
-- [Create Micro Stories](hhttps://github.com/TranJohnny/microcosm_app/wiki/Micro-Stories)
+- [Create Micro Stories](https://github.com/TranJohnny/microcosm_app/wiki/Micro-Stories)
 - [Managing Existing Resumes](https://github.com/TranJohnny/microcosm_app/wiki/Managing-Existing-Resumes)
 - [Live Preview](https://github.com/TranJohnny/microcosm_app/wiki/Live-Preview)
 - [Form for Resume Creation](https://github.com/TranJohnny/microcosm_app/wiki/Form-for-Resume-Creation)
