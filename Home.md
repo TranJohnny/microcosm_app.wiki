@@ -1,3 +1,1 @@
-
-
-<img src="./splash.svg">
+Welcome to the Microcosm App home!
