@@ -1,4 +1,4 @@
-## [Resume Templates](https://github.com/Potaten2015/AA-Resume-Builder-Project/wiki/Resume-Templates)
+## [Micro Stories](https://github.com/TranJohnny/microcosm_app/wiki/Micro-Stories)
 
 - **Database**
   - Database will contain a templates table with information about how the template will style section types.
@@ -7,23 +7,23 @@
 - **Frontend**
   - Selecting a template will load the resume builder form with styling options for the user to work with.
 
-## [Managing Existing Resumes](https://github.com/Potaten2015/AA-Resume-Builder-Project/wiki/Managing-Existing-Resumes)
+## [Micro Formats](https://github.com/TranJohnny/microcosm_app/wiki/Use-Micro-Formats)
 - **Database**
   - The database will contain a resumes table which will contain the generated html for the resume and a relationship to the user that created it. 
 - **Backend**
   - 
 - **Frontend**
 
-## [Live Preview](https://github.com/Potaten2015/AA-Resume-Builder-Project/wiki/Live-Preview)
+## [Timeline](https://github.com/TranJohnny/microcosm_app/wiki/Timeline)
 - **Database**
 - **Backend**
 - **Frontend**
 
-## [Form for Resume Creation](https://github.com/Potaten2015/AA-Resume-Builder-Project/wiki/Form-for-Resume-Creation)
+## [Follow Users and Stories](https://github.com/TranJohnny/microcosm_app/wiki/Follow-Users-and-Stories)
 - **Database**
 - **Backend**
 - **Frontend**
-## [Bonus: Tags Filtering and Searching](https://github.com/Potaten2015/AA-Resume-Builder-Project/wiki/Bonus:-Tags-Filtering-and-Searching)
+## [Bonus: Coin Economy and Levels!](https://github.com/TranJohnny/microcosm_app/wiki/Coin-Economy-and-Levels!)
 - **Database**
 - **Backend**
 - **Frontend**
