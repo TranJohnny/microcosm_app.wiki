@@ -1,1 +1,1 @@
-Users can follow other users, so that the micro stories made by the users they follow show up on their timeline.
+Users have a timeline, which shows a record of the Micro Stories they have created.  They can also search for other users and stories here.
