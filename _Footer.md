@@ -1,1 +1,1 @@
-An App By: [Johnny Tran](https://github.com/TranJohnny)
+An App By: [Johnny Tran](https://github.com/TranJohnny) [LinkedIn](http://linkedin.com/in/thejohnnytran)
