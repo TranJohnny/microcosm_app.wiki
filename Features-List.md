@@ -16,4 +16,4 @@
 
 ## [Bonus: Coin Economy and Levels!](https://github.com/TranJohnny/microcosm_app/wiki/Coin-Economy-and-Levels!)
 
-### Every action grants coins! Users can spend coins to subscribe to higher tiers of a creator's content; to access, for example, special Micro Stories, or the ability to message creators directly.
+#### Every action grants coins! Users can spend coins to subscribe to higher tiers of a creator's content; to access, for example, special Micro Stories, or the ability to message creators directly.
