@@ -13,6 +13,8 @@
 | `email`           |  string   | not null, unique      |
 | `hashed_password` |  string   | not null              |
 | `coins`           |  integer  | default: 1000         |
+| `level`           |  integer  | default: 1            |
+| `exp`             |  integer  | default: 0            |
 | `created_at`      | datetime  | not null              |
 | `updated_at`      | datetime  | not null              |
 
