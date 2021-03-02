@@ -1,0 +1,1 @@
+Users can earn trophies for special actions, like hitting a milestone number of posts or followers.  Trophies can net users even more coins!
