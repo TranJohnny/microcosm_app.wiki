@@ -1,1 +1,0 @@
-Users can follow other users, so that the micro stories made by the users they follow show up on their timeline.
