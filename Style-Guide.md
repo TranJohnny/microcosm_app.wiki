@@ -5,9 +5,9 @@
 ## Wireframes
 
 ## Fonts
-### Headers and Spotlight Text
+#### Headers and Spotlight Text
 Offside
-### Hooks and Taglines
+#### Hooks and Taglines
 Open Sans
-### All other body text
+#### All other body text
 Amiko
