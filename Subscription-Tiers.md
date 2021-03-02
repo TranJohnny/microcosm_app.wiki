@@ -1,0 +1,1 @@
+Users can use coins to access premium content.  Users can lock their content behind special subscription tiers.
