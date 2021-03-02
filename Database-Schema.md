@@ -1,66 +1,90 @@
 # Schema
 
-[[Resume_Builder.png]]
+[[Microcosm.png]]
 
 ## `Users`
 
-| column name      | data type | details                   |
-| :--------------- | :-------: | :------------------------ |
-| `id`             |  integer  | not null, primary key     |
-| `username`       |  string   | not null, indexed, unique |
-| `email`          |  string   | not null, indexed, unique |
-| `hashedPassword` |  string   | not null                  |
-| `createdAt`      | datetime  | not null                  |
-| `updatedAt`      | datetime  | not null                  |
+| column name       | data type | details               |
+| :---------------- | :-------: | :-------------------- |
+| `id`              |  integer  | not null, primary key |
+| `first_name`      |  string   | not null              |
+| `last_name`       |  string   | not null              |
+| `username`        |  string   | not null, unique      |
+| `email`           |  string   | not null, unique      |
+| `hashed_password` |  string   | not null              |
+| `coins`           |  integer  | default: 1000         |
+| `created_at`      | datetime  | not null              |
+| `updated_at`      | datetime  | not null              |
+
+## `Stories`
+
+| column name | data type | details               |
+| :---------- | :-------: | :-------------------- |
+| `id`        |  integer  | not null, primary key |
+| `title`     |  string   | not null              |
+| `parts`     |  integer  | default: 1            |
+| `tier`      |  integer  | default: 1            |
+| `author_id` |  integer  | foreign_key: Users.id |
+| `createdAt` | datetime  | not null              |
+| `updatedAt` | datetime  | not null              |
 
 ## `Micro_Stories`
 
-| column name    | data type | details               |
-| :------------- | :-------: | :-------------------- |
-| `id`           |  integer  | not null, primary key |
-| `name`         |  string   | not null              |
-| `description`  |   text    | not null              |
-| `ingredients`  |   text    | not null              |
-| `instructions` |   text    | not null              |
-| `author`       |  string   | not null              |
-| `createdAt`    | datetime  | not null              |
-| `updatedAt`    | datetime  | not null              |
+| column name | data type | details                 |
+| :---------- | :-------: | :---------------------- |
+| `id`        |  integer  | not null, primary key   |
+| `story_id`  |  integer  | foreign_key: Stories.id |
+| `format_id` |  integer  | foreign_key: Formats.id |
+| `part`      |  integer  | not null                |
+| `content`   |   text    | not null                |
+| `createdAt` | datetime  | not null                |
+| `updatedAt` | datetime  | not null                |
 
+## `Formats`
 
-## `Micro_Formats`
-
-| column name | data type | details                        |
-| :---------- | :-------: | :----------------------------- |
-| `id`        |  integer  | not null, primary key          |
-| `userId`    |  integer  | not null, indexed, foreign key |
-| `name`      |  string   | not null, indexed, foreign key |
-| `createdAt` | datetime  | not null                       |
-| `updatedAt` | datetime  | not null                       |
-
-- `userId` references `Users` table`
-- Sequelize `belongsToMany` `Recipes` through `CupboardRecipes` as `savedCupboards` association
+| column name | data type | details               |
+| :---------- | :-------: | :-------------------- |
+| `id`        |  integer  | not null, primary key |
+| `name`      |  string   | not null              |
 
 ## `User_Subscriptions` (Join Table)
 
-| column name  | data type | details                 |
-| :----------- | :-------: | :---------------------- |
-| `id`         |  integer  | not null, primary key   |
-| `userId` |  integer  | not null, foreign key   |
-| `followerId`   |  integer  | not null, foreign key   |
+| column name  | data type | details               |
+| :----------- | :-------: | :-------------------- |
+| `id`         |  integer  | not null, primary key |
+| `userId`     |  integer  | not null, foreign key |
+| `followerId` |  integer  | not null, foreign key |
 
-## `Ratings`
+## `Subscriptions`
 
-| column name  | data type | details                |
-| :----------- | :-------: | :--------------------- |
-| `id`         |  integer  | not null, primary key  |
-| `userId`     |  integer  | not null, foreign key  |
-| `content`    |   text    |                        |
-| `starRating` |  integer  | not null, min 1, max 5 |
-| `recipeId`   |  integer  | not null, foreign key |
-| `createdAt`  | datetime  | not null               |
-| `updatedAt`  | datetime  | not null               |
+| column name   | data type | details                        |
+| :------------ | :-------: | :----------------------------- |
+| `id`          |  integer  | not null, primary key          |
+| `follower_id` |  integer  | not null, foreign key: User.id |
+| `creator_id`  |  integer  | not null, foreign key: User.id |
+| `tier`        |  integer  | default: 0                     |
+| `createdAt`   | datetime  | not null                       |
+| `updatedAt`   | datetime  | not null                       |
 
-- `content` is allowed to be null so users can add star ratings without reviews
-- `starRating` is required for any `Rating`
-- Sequelize `belongsTo` `Recipes`
-- Sequelize `belongsTo` `Users` 
+## `Likes`
+
+| column name      | data type | details                        |
+| :--------------- | :-------: | :----------------------------- |
+| `id`             |  integer  | not null, primary key          |
+| `user_id`        |  integer  | not null, foreign key: User.id |
+| `story_id`       |  integer  | foreign key: Stories.id        |
+| `micro_story_id` |  integer  | foreign key: Micro_Stories.id  |
+| `createdAt`      | datetime  | not null                       |
+
+## `Comments`
+
+| column name      | data type | details                        |
+| :--------------- | :-------: | :----------------------------- |
+| `id`             |  integer  | not null, primary key          |
+| `user_id`        |  integer  | not null, foreign key: User.id |
+| `story_id`       |  integer  | foreign key: Stories.id        |
+| `micro_story_id` |  integer  | foreign key: Micro_Stories.id  |
+| `reply_id`       |  integer  | foreign key: Comments.id       |
+| `content`        |  string   | not null                       |
+| `createdAt`      | datetime  | not null                       |
+| `updatedAt`      | datetime  | not null                       |
