@@ -1,8 +1,10 @@
 Welcome to the Microcosm App home!
+[[Logo.png]]
 
 # Explore the MicroCOSMOS!
 
 ### Microcosm is a place to explore the smaller narratives that make up the bigger picture
+
 The Microcosm format encourages creators to explore small and focused narratives. They are intended to encourage creators to write often, and to make stories convenient and engaging to readers.
 
 Explore the technology and purpose of the app in the pages in the navigation panel!
