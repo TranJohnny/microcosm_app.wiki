@@ -4,11 +4,9 @@
 
 #### Micro stories support three core formats: Micro Poems, Micro Novels, and Micro Plays.
 
-## [Timeline](https://github.com/TranJohnny/microcosm_app/wiki/Timeline)
+## [Timeline/Subscriptions](https://github.com/TranJohnny/microcosm_app/wiki/Timeline)
 
 #### Users have a timeline, which shows a record of the Micro Stories they have created. They can also search for other users and stories here.
-
-## [Follow Users and Stories](https://github.com/TranJohnny/microcosm_app/wiki/Follow-Users-and-Stories)
 
 #### Users can follow other users, so that the micro stories made by the users they follow show up on their timeline.
 
