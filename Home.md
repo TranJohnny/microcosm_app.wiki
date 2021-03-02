@@ -1,5 +1,5 @@
 Welcome to the Microcosm App home!
-[[Logo.png]]
+[[whitelogo.png]]
 
 # Explore the MicroCOSMOS!
 
