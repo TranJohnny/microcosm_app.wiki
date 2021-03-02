@@ -17,3 +17,7 @@
 ## [Subscription Tiers](https://github.com/TranJohnny/microcosm_app/wiki/Subscription-Tiers)
 
 #### Users can use coins to access premium content. Users can lock their content behind special subscription tiers.
+
+## [Bonus: Trophies, Achievements, Gifts](https://github.com/TranJohnny/microcosm_app/wiki/Bonus:-Trophies,-Achievements,-Gifts)
+
+#### Users can earn trophies for special actions, like hitting a milestone number of posts or followers. Trophies can net users even more coins!
