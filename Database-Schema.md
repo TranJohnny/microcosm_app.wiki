@@ -70,23 +70,32 @@
 
 ## `Likes`
 
-| column name      | data type | details                        |
-| :--------------- | :-------: | :----------------------------- |
-| `id`             |  integer  | not null, primary key          |
-| `user_id`        |  integer  | not null, foreign key: User.id |
-| `story_id`       |  integer  | foreign key: Stories.id        |
-| `micro_story_id` |  integer  | foreign key: Micro_Stories.id  |
-| `createdAt`      | datetime  | not null                       |
+| column name | data type | details                        |
+| :---------- | :-------: | :----------------------------- |
+| `id`        |  integer  | not null, primary key          |
+| `user_id`   |  integer  | not null, foreign key: User.id |
+| `like_id`   |  integer  | not null                       |
+| `like_type` |  string   | not null                       |
+| `createdAt` | datetime  | not null                       |
 
 ## `Comments`
 
-| column name      | data type | details                        |
-| :--------------- | :-------: | :----------------------------- |
-| `id`             |  integer  | not null, primary key          |
-| `user_id`        |  integer  | not null, foreign key: User.id |
-| `story_id`       |  integer  | foreign key: Stories.id        |
-| `micro_story_id` |  integer  | foreign key: Micro_Stories.id  |
-| `reply_id`       |  integer  | foreign key: Comments.id       |
-| `content`        |  string   | not null                       |
-| `createdAt`      | datetime  | not null                       |
-| `updatedAt`      | datetime  | not null                       |
+| column name    | data type | details                        |
+| :------------- | :-------: | :----------------------------- |
+| `id`           |  integer  | not null, primary key          |
+| `user_id`      |  integer  | not null, foreign key: User.id |
+| `comment_id`   |  integer  | not null                       |
+| `comment_type` |  string   | not null                       |
+| `content`      |  string   | not null                       |
+| `createdAt`    | datetime  | not null                       |
+| `updatedAt`    | datetime  | not null                       |
+
+## `Notifications`
+
+| column name | data type | details                        |
+| :---------- | :-------: | :----------------------------- |
+| `id`        |  integer  | not null, primary key          |
+| `user_id`   |  integer  | not null, foreign key: User.id |
+| `content`   |  string   | not null                       |
+| `createdAt` | datetime  | not null                       |
+| `updatedAt` | datetime  | not null                       |
