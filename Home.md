@@ -1,9 +1,10 @@
 Welcome to the Microcosm App home!
 [[whitelogo.png]]
 
+## Live Link: [Microcosm]
 # Explore the MicroCOSMOS!
 
-Live Link: [Microcosm]
+
 
 ### Microcosm is a place to explore the smaller narratives that make up the bigger picture
 Microcosm is all about creating bite-sized stories and engaging with other users.
