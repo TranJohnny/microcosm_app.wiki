@@ -1,7 +1,7 @@
 Welcome to the Microcosm App home!
 [[whitelogo.png]]
 
-## Live Link: [Microcosm]
+## Link: Unfortunately this project is no longer live due to Heroku's service changes
 # Explore the MicroCOSMOS!
 
 
